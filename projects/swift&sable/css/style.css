@@ -108,7 +108,7 @@ body {
 
 #about-me .portrait {
     width: 200%;
-    background-color: #1b120a;
+    background-color: white;
     padding: 26px 30px;
     padding-bottom: 10px;
     margin-top: 20px;
@@ -200,18 +200,33 @@ h4 {
     object-fit: cover;
     width: 500px;
     margin: 0px 14px;
+    margin-bottom: 25px;
 }
 
 #mystic {
     display: inline-block;
     padding: 2px;
     margin-bottom: 50px;
-    margin-top: 20px;
+    margin-top: 5px;
 }
 
 #mystic img {
     object-fit: cover;
-    width: 1050px;
+    width: 500px;
+    height: 250px;
+    margin: 20px;
+}
+
+#yardsigns img{
+    width: 350px;
+    margin-top: 25px;
+    margin-bottom: 60px;
+}
+
+#magazine img{
+    width: 250px;
+    margin: 7px;
+    margin-top: 25px;
 }
 
 #figma {
