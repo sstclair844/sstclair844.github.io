@@ -11,9 +11,22 @@ body {
     background-color: white;
 }
 
+.navbar {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.navbar a {
+    padding: 12px;
+    color: #1b120a;
+    font-family: "Abril Fatface", serif;
+}
+
 #main-body {
     display: flex;
     flex-direction: column;
+    margin: auto;
 }
 
 #hero {
@@ -25,6 +38,8 @@ body {
     justify-content: center;
     align-items: flex-start;
     text-align: center;
+    margin-bottom: 60px;
+    padding-top: 20px;
 }
 
 #hero img {
@@ -48,25 +63,15 @@ body {
     justify-content: center;
 } 
 
-.anchors a {
-    display: inline-block;
-    padding: 8px 40px;
-    text-decoration: none;
-    background-color: #b08a59;
-    color: #1b120a;
-    font-size: 24px;
-    font-weight: bold;
-    margin: 50px 40px;
-    border-radius: 40px;
-    font-family: "Abril Fatface", serif;
-}
-
 #layout,
 #layout-3 {
     max-width: 1200px;
     margin: 10px auto;
     text-align: center;
     background-color: #efe9e0;
+    padding-top: 20px;
+    border: 5px solid #efe9e0;
+    outline: 12px dotted #efe9e0;
 }
 
 #layout h5 {
@@ -79,18 +84,18 @@ body {
 #about-me {
     display: flex;
     max-width: 1200px;
-    margin: 10px auto;
+    margin: 10px 50px;
     align-items: center;
 }
 
 #about-me .paragraph {
-    border: 2px solid #b08a59;
     margin-right: 100px;
     align-items: flex-end;
-    padding: 0px 50px;
-    padding-bottom: 40px;
+    padding: 0px 20px;
+    padding-bottom: 50px;
     padding-top: 10px;
     margin-top: 15px;
+    background-color: white;
 }
 
 #hello {
@@ -111,22 +116,32 @@ body {
     background-color: white;
     padding: 26px 30px;
     padding-bottom: 10px;
-    margin-top: 20px;
+    margin-top: 0px;
 }
 
 .portrait img {
     width: 100%;
     height: 300px;
     object-fit: cover;
-    margin-bottom: 15px;
+}
+
+#my-process {
+    text-align: center;
+    width: 1100px;
+    display: inline-block;
+}
+
+#my-process h2 {
+    margin-bottom: 60px;
+    margin-top: 0px;
 }
 
 #process {
-    border: 2px solid #b08a59;
-    margin: 24px 100px;
-    padding: 50px 100px;
+    padding: 60px 50px;
     font-size: 18px;
     color: #1b120a;
+    background-color: white;
+    margin-top: 50px;
 }
 
 h2 {
@@ -160,7 +175,7 @@ h4 {
     text-decoration: underline;
 }
 
-.campaign {
+#campaign {
     display: flex;
     display: inline-block;
     padding: 2px;
@@ -168,49 +183,20 @@ h4 {
     margin-top: 20px;
 }
 
-.campaign img {
+#campaign img {
     object-fit: cover;
     width: 250px;
     margin: 3px;
 }
 
-.posters {
-    display: flex;
-    display: inline-block;
-    padding: 2px;
-    margin-bottom: 50px;
-    margin-top: 10px;
-}
-
-.posters img {
-    object-fit: cover;
-    width: 500px;
-    margin: 10px;
-    margin-top: 20px;
-}
-
-.books {
-    display: inline-block;
-    padding: 2px;
-    margin-bottom: 50px;
-    margin-top: 20px;
-}
-
-.books img {
-    object-fit: cover;
-    width: 500px;
-    margin: 0px 14px;
-    margin-bottom: 25px;
-}
-
-#mystic {
+#brand {
     display: inline-block;
     padding: 2px;
     margin-bottom: 50px;
     margin-top: 5px;
 }
 
-#mystic img {
+#brand img {
     object-fit: cover;
     width: 500px;
     height: 250px;
@@ -221,6 +207,10 @@ h4 {
     width: 350px;
     margin-top: 25px;
     margin-bottom: 60px;
+}
+
+#magazine {
+    padding-bottom: 40px;
 }
 
 #magazine img{
@@ -250,6 +240,8 @@ h4 {
     background-color: #efe9e0;
     display: flex;
     flex-direction: column;
+    border: 5px solid #efe9e0;
+    outline: 12px dotted #efe9e0;
 }
 
 #layout-2 h4 {
@@ -285,6 +277,7 @@ h4 {
     max-width: 1150px;
     margin: 0px 50px;
     margin-top: 10px;
+    padding-bottom: 20px;
 }
 
 .print-web img {
@@ -309,6 +302,11 @@ h4 {
 
 #layout-3 a {
     margin: 50px 15px;
+    padding: 12px 24px;
+    background-color: #b08a59;
+    color: #1b120a;
+    border-radius: 30px;
+
 }
 
 #video video {
@@ -350,15 +348,58 @@ h4 {
 }
 
 #bottom-logo img {
-    width: 600px;
+    max-width: 500px;
     padding-top: 50px;
     margin-bottom: 0px;
-    margin: 50px;
+    margin: 40px;
 }
 
 #bottom-logo p {
     margin-top: 0px;
     padding-bottom: 24px;
+}
+
+#work {
+    text-align: center;
+    margin-top: 0px;
+}
+
+#contact {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+#contact p {
+    color: #1b120a;
+}
+
+#contact a {
+    color: #1b120a;
+}
+
+#email {
+    padding: 30px 50px;
+    margin: 30px 50px;
+    background-color: #efe9e0;
+    width: 400px;
+    border-radius: 30px;
+    border: 5px solid #efe9e0;
+    outline: 12px dotted #efe9e0;
+}
+
+#linkedin {
+    padding: 30px 50px;
+    margin: 30px 50px;
+    background-color: #efe9e0;
+    width: 400px;
+    border-radius: 30px;
+    border: 5px solid #efe9e0;
+    outline: 12px dotted #efe9e0;
+}
+#disclaimer {
+    text-align: center;
 }
 
 @media screen and (max-width: 1400px) {
@@ -410,10 +451,6 @@ h4 {
         width: 100%;
     }
 
-    .anchors a {
-        margin: 14px;
-    }
-
     #layout-3 a {
         margin: 14px;
     }
@@ -424,8 +461,6 @@ h4 {
 }
 
 @media screen and (max-width: 950px) {
-    .posters img,
-    .books img,
     #logo img {
         width: 75%;
         margin-left: 10px;
@@ -469,25 +504,12 @@ h4 {
     }
 }
 
-@media screen and (max-width: 670px) {
-    .posters img,
-    .books img {
-        width: 75%;
-        flex-direction: column;
-    }
-
-
     #bottom-logo {
         width: 100%;
     }
 
     #bottom-logo img {
-        width: 110%;
-    }
-
-    .campaign img {
-        width: 75%;
-        flex-direction: column;
+        width: 30%;
     }
 
     #process {
@@ -502,12 +524,9 @@ h4 {
     #about-me .paragraph {
         margin: 50px 0px;
     }
-}
 
 @media screen and (max-width: 500px) {
-    .campaign,
-    .posters,
-    .books {
+    #campaign img{
         columns: 1;
         width: 90%;
     }
@@ -516,7 +535,7 @@ h4 {
         width: 50%;
     }
 
-    #mystic img {
+    #brand img {
         width: 65%;
         margin: 0px 36px;
     }
@@ -539,10 +558,6 @@ h4 {
     .print-web {
         columns: 1;
         width: 70%;
-    }
-
-    .books {
-        margin-bottom: 0px;
     }
 
     #layout-2 {
@@ -575,6 +590,7 @@ h4 {
 
     #bottom-logo {
         padding: 0px 24px;
+        width: 30%;
     }
 
     #disclaimer {
