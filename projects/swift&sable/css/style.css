@@ -362,6 +362,35 @@ h4 {
 #work {
     text-align: center;
     margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.contact-container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 0px;
+}
+
+.contact-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: #efe9e0;
+    width: 800px;
+    border-radius: 30px;
+    border: 5px solid #efe9e0;
+    outline: 12px dotted #efe9e0;
+    margin-top: 0px;
+    padding: 60px 80px;
+}
+
+.contact-left-title h2{
+    font-weight: 600;
+    margin-bottom: 5px;
+    margin-top: 0px;
 }
 
 #contact {
@@ -371,33 +400,47 @@ h4 {
     margin-bottom: 100px;
 }
 
-#contact p {
-    color: #1b120a;
-}
-
-#contact a {
-    color: #1b120a;
-}
-
-#email {
-    padding: 30px 50px;
-    margin: 30px 50px;
-    background-color: #efe9e0;
+.contact-inputs {
     width: 400px;
-    border-radius: 30px;
-    border: 5px solid #efe9e0;
-    outline: 12px dotted #efe9e0;
+    height: 50px;
+    border: none;
+    outline: none;
+    padding-left: 25px;
+    font-weight: 500;
+    color: grey;
+    border-radius: 50px;
 }
 
-#linkedin {
-    padding: 30px 50px;
-    margin: 30px 50px;
-    background-color: #efe9e0;
-    width: 400px;
-    border-radius: 30px;
-    border: 5px solid #efe9e0;
-    outline: 12px dotted #efe9e0;
+.contact-left textarea {
+    height: 140px;
+    padding-top: 15px;
+    border-radius: 20px;
 }
+
+.contact-inputs:focus {
+    border: 2px solid #b08a59;
+}
+
+.contact-inputs::placeholder {
+    color: grey;
+}
+
+.contact-left button {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 16px;
+    color: #1b120a;
+    gap: 10px;
+    border: none;
+    border-radius:  50px;
+    background-color: white;
+}
+
+.contact-left button:focus {
+    border: 2px solid #b08a59;
+}
+
 #disclaimer {
     text-align: center;
 }
